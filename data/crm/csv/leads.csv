@@ -1,0 +1,26 @@
+lead_id,first_name,last_name,company,industry,email,city,state,source,rating,status,owner,created,notes
+L012,Linda,Hale,(Homeowner),Residential,linda.hale@mail.example,Clovis,CA,Google Ads,Cold,Contacted,Jordan Kim,2026-12-03,Asked about battery backup
+L021,Derek,Chen,(Homeowner),Residential,derek.chen@mail.example,Reno,NV,Google Ads,Warm,Qualified,Tom Becker,2026-12-03,Asked about battery backup
+L023,Sofia,Hale,(Homeowner),Residential,sofia.hale@mail.example,Clovis,CA,Referral,Hot,New,Jordan Kim,2026-12-02,
+L005,Ana,Castillo,Sacramento Valley Church Campus,Nonprofit,ana@sacramento.example,Sacramento,CA,Inbound - Website,Warm,New,Priya Natarajan,2026-12-01,Interested in direct pay ITC for nonprofits.
+L018,Leah,Murphy,(Homeowner),Residential,leah.murphy@mail.example,Reno,NV,Google Ads,Cold,New,Tom Becker,2026-11-29,Avg electric bill $310/mo
+L024,Linda,Walsh,(Homeowner),Residential,linda.walsh@mail.example,Folsom,CA,Google Ads,Warm,Unqualified,Tom Becker,2026-11-29,Roof is north-facing
+L004,Rosa,Reed,Mother Lode Hardware,Retail,rosa@mother.example,Auburn,CA,Referral,Hot,Contacted,Priya Natarajan,2026-11-28,Referred by Pinecrest Hills Winery.
+L016,Julia,Brooks,(Homeowner),Residential,julia.brooks@mail.example,Folsom,CA,Home Show,Warm,Qualified,Tom Becker,2026-11-28,Avg electric bill $310/mo
+L010,Derek,Murphy,(Homeowner),Residential,derek.murphy@mail.example,Elk Grove,CA,Home Show,Cold,Contacted,Tom Becker,2026-11-27,Roof is north-facing
+L002,Rachel,Brooks,Comstock Brewing Co.,Food & Beverage,rachel@comstock.example,Reno,NV,Event,Warm,Contacted,Lucia Ferreira,2026-11-26,Met at Reno Chamber mixer.
+L007,Fatima,Duarte,Fresno Fruit Exchange,Agriculture,fatima@fresno.example,Fresno,CA,Trade Show,Warm,Qualified,Priya Natarajan,2026-11-26,World Ag Expo lead.
+L014,Fatima,Reed,(Homeowner),Residential,fatima.reed@mail.example,Reno,NV,Inbound - Website,Warm,Unqualified,Tom Becker,2026-11-25,Avg electric bill $310/mo
+L017,James,Reed,(Homeowner),Residential,james.reed@mail.example,Sparks,NV,Home Show,Warm,New,Tom Becker,2026-11-25,Roof is north-facing
+L001,Linda,Ortega,Ridgeview Senior Living,Healthcare,linda@ridgeview.example,Roseville,CA,Inbound - Website,Hot,New,Priya Natarajan,2026-11-22,Asked for solar + backup power for memory care wing.
+L011,Nina,Walsh,(Homeowner),Residential,nina.walsh@mail.example,Folsom,CA,Inbound - Website,Cold,Unqualified,Tom Becker,2026-11-22,Asked about battery backup
+L006,Fatima,Yates,High Desert Logistics,Logistics,fatima@high.example,Sparks,NV,Outbound,Cold,Contacted,Lucia Ferreira,2026-11-21,
+L008,Mei,Cole,(Homeowner),Residential,mei.cole@mail.example,Roseville,CA,Inbound - Website,Cold,Contacted,Tom Becker,2026-11-19,"Has EV, wants charger"
+L009,Rosa,Alvarez,(Homeowner),Residential,rosa.alvarez@mail.example,Davis,CA,Home Show,Warm,New,Tom Becker,2026-11-19,"Has EV, wants charger"
+L003,Carlos,Foster,Sunrise Dental Group,Healthcare,carlos@sunrise.example,Folsom,CA,Google Ads,Warm,New,Priya Natarajan,2026-11-15,
+L015,Paul,Park,(Homeowner),Residential,paul.park@mail.example,Sacramento,CA,Home Show,Cold,New,Tom Becker,2026-11-15,"Has EV, wants charger"
+L022,Paul,Grant,(Homeowner),Residential,paul.grant@mail.example,Reno,NV,Facebook Ads,Warm,New,Tom Becker,2026-11-13,Roof is north-facing
+L025,Brian,Ortega,(Homeowner),Residential,brian.ortega@mail.example,Sparks,NV,Referral,Warm,Qualified,Tom Becker,2026-11-13,
+L020,Michael,Delgado,(Homeowner),Residential,michael.delgado@mail.example,Sparks,NV,Google Ads,Cold,Contacted,Tom Becker,2026-11-12,"Has EV, wants charger"
+L013,Nina,Duarte,(Homeowner),Residential,nina.duarte@mail.example,Sacramento,CA,Facebook Ads,Cold,Contacted,Tom Becker,2026-11-09,Avg electric bill $310/mo
+L019,Julia,Duarte,(Homeowner),Residential,julia.duarte@mail.example,Elk Grove,CA,Facebook Ads,Warm,New,Tom Becker,2026-11-08,Roof is north-facing

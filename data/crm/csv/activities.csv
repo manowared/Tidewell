@@ -1,0 +1,127 @@
+activity_id,type,subject,account_id,deal_id,contact_id,owner,date,status,notes
+T126,Email,Sent proposal & financing options,A040,D056,C057,Tom Becker,2025-09-17,Completed,Spouse wants to see financing options.
+T098,Email,Sent proposal & financing options,A033,D045,C047,Tom Becker,2025-10-05,Completed,
+T097,Meeting,In-home energy consultation,A033,D045,C047,Tom Becker,2025-10-17,Completed,Asked about the 25-year warranty.
+T091,Email,Sent proposal & financing options,A032,D042,C046,Tom Becker,2025-11-23,Completed,Customer asked about net metering (NEM 3.0).
+T090,Meeting,In-home energy consultation,A032,D042,C046,Tom Becker,2025-12-07,Completed,
+T124,Email,Sent proposal & financing options,A040,D055,C057,Tom Becker,2025-12-29,Completed,Roof may need replacement in 5 yrs.
+T125,Call,Follow-up call,A040,D055,C057,Tom Becker,2026-01-14,Completed,Spouse wants to see financing options.
+T065,Task,Collect utility bills,A025,D031,C035,Tom Becker,2026-02-27,Completed,Interested in battery for outages.
+T123,Task,Collect utility bills,A039,D054,C056,Tom Becker,2026-03-06,Completed,
+T082,Call,Follow-up call,A030,D038,C043,Tom Becker,2026-03-13,Completed,Spouse wants to see financing options.
+T083,Task,Collect utility bills,A030,D038,C043,Tom Becker,2026-03-13,Completed,Roof may need replacement in 5 yrs.
+T066,Meeting,In-home energy consultation,A025,D031,C035,Tom Becker,2026-03-14,Completed,Roof may need replacement in 5 yrs.
+T085,Meeting,In-home energy consultation,A030,D038,C043,Tom Becker,2026-03-14,Completed,Customer asked about net metering (NEM 3.0).
+T121,Email,Sent proposal & financing options,A039,D054,C056,Tom Becker,2026-03-16,Completed,Roof may need replacement in 5 yrs.
+T122,Email,Sent proposal & financing options,A039,D054,C056,Tom Becker,2026-03-17,Completed,Spouse wants to see financing options.
+T084,Call,Follow-up call,A030,D038,C043,Tom Becker,2026-03-18,Completed,Customer asked about net metering (NEM 3.0).
+T078,Call,Follow-up call,A029,D037,C041,Tom Becker,2026-04-06,Completed,Roof may need replacement in 5 yrs.
+T120,Task,Collect utility bills,A039,D054,C056,Tom Becker,2026-04-16,Completed,
+T092,Email,Sent proposal & financing options,A032,D043,C046,Tom Becker,2026-05-01,Completed,Spouse wants to see financing options.
+T029,Meeting,In-home energy consultation,A018,D018,C027,Tom Becker,2026-05-07,Completed,Interested in battery for outages.
+T081,Call,Follow-up call,A029,D037,C041,Tom Becker,2026-05-07,Completed,Asked about the 25-year warranty.
+T036,Call,Follow-up call,A020,D021,C029,Tom Becker,2026-05-14,Completed,Customer asked about net metering (NEM 3.0).
+T080,Task,Collect utility bills,A029,D037,C041,Tom Becker,2026-05-18,Completed,Customer asked about net metering (NEM 3.0).
+T113,Call,Follow-up call,A037,D051,C054,Tom Becker,2026-05-26,Completed,Interested in battery for outages.
+T079,Meeting,In-home energy consultation,A029,D037,C041,Tom Becker,2026-06-04,Completed,Spouse wants to see financing options.
+T035,Call,Follow-up call,A020,D020,C029,Tom Becker,2026-06-05,Completed,Customer asked about net metering (NEM 3.0).
+T064,Call,Follow-up call,A025,D030,C035,Tom Becker,2026-06-05,Completed,Interested in battery for outages.
+T112,Task,Collect utility bills,A037,D051,C054,Tom Becker,2026-06-06,Completed,Interested in battery for outages.
+T033,Call,Follow-up call,A020,D020,C029,Tom Becker,2026-06-07,Completed,Interested in battery for outages.
+T034,Email,Sent proposal & financing options,A020,D020,C029,Tom Becker,2026-06-08,Completed,Asked about the 25-year warranty.
+T032,Meeting,In-home energy consultation,A020,D020,C029,Tom Becker,2026-06-09,Completed,Spouse wants to see financing options.
+T114,Task,Collect utility bills,A037,D051,C054,Tom Becker,2026-06-16,Completed,Interested in battery for outages.
+T037,Email,Sent proposal & financing options,A020,D021,C029,Tom Becker,2026-06-24,Completed,Comparing with a competitor quote.
+T063,Task,Collect utility bills,A025,D030,C035,Tom Becker,2026-07-01,Completed,Spouse wants to see financing options.
+T047,Meeting,In-home energy consultation,A022,D025,C031,Tom Becker,2026-07-06,Completed,Asked about the 25-year warranty.
+T046,Meeting,In-home energy consultation,A022,D025,C031,Tom Becker,2026-07-10,Completed,Roof may need replacement in 5 yrs.
+T076,Meeting,In-home energy consultation,A028,D036,C039,Jordan Kim,2026-07-20,Completed,
+T086,Task,Collect utility bills,A030,D039,C043,Tom Becker,2026-07-30,Completed,Roof may need replacement in 5 yrs.
+T077,Meeting,In-home energy consultation,A028,D036,C039,Jordan Kim,2026-07-31,Completed,Comparing with a competitor quote.
+T031,Task,Collect utility bills,A019,D019,C028,Tom Becker,2026-08-01,Completed,Asked about the 25-year warranty.
+T049,Call,Follow-up call,A022,D025,C031,Tom Becker,2026-08-02,Completed,Interested in battery for outages.
+T106,Meeting,In-home energy consultation,A036,D049,C053,Jordan Kim,2026-08-05,Completed,
+T030,Task,Collect utility bills,A019,D019,C028,Tom Becker,2026-08-07,Completed,Interested in battery for outages.
+T100,Email,Sent proposal & financing options,A034,D046,C049,Tom Becker,2026-08-11,Completed,
+T001,Meeting,On-site walkthrough of cold rooms and roof,A001,D001,C001,Priya Natarajan,2026-08-15,Completed,"Roof is 2019 TPO, good condition. Main load is refrigeration compressors; demand charges ~38% of bill."
+T099,Email,Sent proposal & financing options,A034,D046,C049,Tom Becker,2026-08-24,Completed,Asked about the 25-year warranty.
+T048,Task,Collect utility bills,A022,D025,C031,Tom Becker,2026-08-27,Completed,Spouse wants to see financing options.
+T053,Meeting,In-home energy consultation,A023,D026,C032,Tom Becker,2026-08-28,Completed,Asked about the 25-year warranty.
+T050,Email,Sent proposal & financing options,A023,D026,C032,Tom Becker,2026-08-31,Completed,Customer asked about net metering (NEM 3.0).
+T052,Task,Collect utility bills,A023,D026,C032,Tom Becker,2026-09-01,Completed,Spouse wants to see financing options.
+T051,Meeting,In-home energy consultation,A023,D026,C032,Tom Becker,2026-09-06,Completed,Asked about the 25-year warranty.
+T002,Email,Sent initial proposal v1 (cash purchase),A001,D001,C001,Priya Natarajan,2026-09-14,Completed,"Proposal v1: $3.82M, 1.2 MW PV + 2 MWh BESS, 6.1 yr payback with ITC."
+T107,Email,Sent proposal & financing options,A036,D049,C053,Jordan Kim,2026-09-16,Completed,Asked about the 25-year warranty.
+T061,Call,Follow-up call,A024,D029,C034,Tom Becker,2026-09-18,Completed,Comparing with a competitor quote.
+T108,Call,Follow-up call,A036,D049,C053,Jordan Kim,2026-09-21,Completed,Comparing with a competitor quote.
+T116,Meeting,In-home energy consultation,A037,D052,C054,Tom Becker,2026-09-21,Completed,Interested in battery for outages.
+T062,Task,Collect utility bills,A024,D029,C034,Tom Becker,2026-09-26,Completed,Roof may need replacement in 5 yrs.
+T060,Call,Follow-up call,A024,D029,C034,Tom Becker,2026-09-27,Completed,Customer asked about net metering (NEM 3.0).
+T070,Email,Sent proposal & financing options,A026,D033,C036,Jordan Kim,2026-09-27,Completed,
+T054,Call,Follow-up call,A023,D027,C032,Tom Becker,2026-09-29,Completed,Spouse wants to see financing options.
+T119,Email,Sent proposal & financing options,A038,D053,C055,Tom Becker,2026-09-29,Completed,Interested in battery for outages.
+T117,Call,Follow-up call,A037,D052,C054,Tom Becker,2026-09-30,Completed,Asked about the 25-year warranty.
+T102,Task,Collect utility bills,A035,D047,C051,Tom Becker,2026-10-02,Completed,Spouse wants to see financing options.
+T115,Call,Follow-up call,A037,D052,C054,Tom Becker,2026-10-04,Completed,
+T118,Call,Follow-up call,A037,D052,C054,Tom Becker,2026-10-04,Completed,Spouse wants to see financing options.
+T069,Meeting,In-home energy consultation,A026,D032,C036,Jordan Kim,2026-10-07,Completed,Customer asked about net metering (NEM 3.0).
+T055,Email,Sent proposal & financing options,A023,D027,C032,Tom Becker,2026-10-11,Completed,Roof may need replacement in 5 yrs.
+T096,Task,Collect utility bills,A033,D044,C047,Tom Becker,2026-10-12,Completed,Comparing with a competitor quote.
+T003,Call,CFO call - financing options,A001,D001,C001,Priya Natarajan,2026-10-19,Completed,Dana prefers a PPA to keep capex off the balance sheet. Asked for side-by-side PPA vs cash.
+T043,Email,Sent proposal & financing options,A022,D024,C031,Tom Becker,2026-10-19,Completed,Comparing with a competitor quote.
+T093,Task,Collect utility bills,A033,D044,C047,Tom Becker,2026-10-19,Completed,
+T094,Email,Sent proposal & financing options,A033,D044,C047,Tom Becker,2026-10-19,Completed,Comparing with a competitor quote.
+T044,Meeting,In-home energy consultation,A022,D024,C031,Tom Becker,2026-10-20,Completed,Asked about the 25-year warranty.
+T068,Meeting,In-home energy consultation,A026,D032,C036,Jordan Kim,2026-10-20,Completed,Interested in battery for outages.
+T041,Call,Follow-up call,A021,D023,C030,Tom Becker,2026-10-22,Completed,Interested in battery for outages.
+T042,Task,Collect utility bills,A022,D024,C031,Tom Becker,2026-10-25,Completed,
+T067,Task,Collect utility bills,A026,D032,C036,Jordan Kim,2026-10-26,Completed,Interested in battery for outages.
+T039,Meeting,In-home energy consultation,A021,D023,C030,Tom Becker,2026-10-27,Completed,Roof may need replacement in 5 yrs.
+T040,Call,Follow-up call,A021,D023,C030,Tom Becker,2026-10-27,Completed,Interested in battery for outages.
+T022,Email,Lost deal notice,A007,D006,C012,Priya Natarajan,2026-10-29,Completed,Neil chose BrightGrid - 14% cheaper. Open to revisit storage in 2027.
+T109,Call,Follow-up call,A036,D050,C053,Jordan Kim,2026-10-29,Completed,Spouse wants to see financing options.
+T101,Meeting,In-home energy consultation,A035,D047,C051,Tom Becker,2026-10-31,Completed,Interested in battery for outages.
+T095,Meeting,In-home energy consultation,A033,D044,C047,Tom Becker,2026-11-01,Completed,Asked about the 25-year warranty.
+T045,Call,Follow-up call,A022,D024,C031,Tom Becker,2026-11-04,Completed,Roof may need replacement in 5 yrs.
+T004,Meeting,Proposal review with Facilities + CFO,A001,D001,C001,Priya Natarajan,2026-11-09,Completed,Competitor SunPeak quoted ~8% lower but no storage. Rick worried about install disruption in peak season (Jun-Sep).
+T105,Call,Follow-up call,A035,D048,C051,Tom Becker,2026-11-09,Completed,Spouse wants to see financing options.
+T006,Email,Sent O&M Premium renewal contract,A002,D002,C004,Nadia Haddad,2026-11-21,Completed,"3-year renewal, $32/kW/yr, 900 kW."
+T074,Meeting,In-home energy consultation,A027,D035,C037,Tom Becker,2026-11-22,Completed,Interested in battery for outages.
+T005,Task,Send revised PPA vs. cash comparison,A001,D001,C001,Priya Natarajan,2026-11-23,Overdue,Promised to Dana by Nov 23. Not sent yet.
+T015,Call,Intro call with Dale Ferris,A010,D008,C017,Lucia Ferreira,2026-11-23,Completed,Wants a tenant-billing model. Needs structural reports for buildings B and C.
+T021,Meeting,Install kickoff,A012,D009,C019,Nadia Haddad,2026-11-23,Completed,Install crew scheduled Jan 12. Permits approved.
+T075,Email,Sent proposal & financing options,A027,D035,C037,Tom Becker,2026-11-23,Completed,
+T014,Meeting,Facilities + CFO proposal review,A009,D007,C015,Priya Natarajan,2026-11-24,Completed,Board meets Dec 15. Arjun wants 3 financing scenarios.
+T027,Call,Follow-up call,A017,D017,C025,Tom Becker,2026-11-25,Completed,Comparing with a competitor quote.
+T017,Meeting,Pre-bid site walk at Fresno depot,A014,D011,C021,Priya Natarajan,2026-11-26,Completed,20 buses converting in 2027. Utility upgrade required - long lead transformer.
+T007,Call,Helen called about Inverter 3 fault,A002,D002,C004,Chris Mendoza,2026-11-27,Completed,Inverter 3 offline since Nov 26. Ticket S-1042 escalated. Helen frustrated - second fault this year.
+T011,Meeting,Proposal presentation to GM,A005,D004,C009,Lucia Ferreira,2026-11-27,Completed,Kara liked the DCFC revenue model. Will wants to see where chargers go relative to service bays.
+T104,Task,Collect utility bills,A035,D048,C051,Tom Becker,2026-11-27,Overdue,Roof may need replacement in 5 yrs.
+T111,Task,Collect utility bills,A036,D050,C053,Jordan Kim,2026-11-27,Overdue,Spouse wants to see financing options.
+T020,Meeting,MSA legal review kickoff,A008,D015,C013,Lucia Ferreira,2026-11-28,Completed,Basin Ridge wants 2-week install SLA per home after framing.
+T056,Meeting,In-home energy consultation,A024,D028,C034,Tom Becker,2026-11-28,Completed,Spouse wants to see financing options.
+T013,Call,Phase 2 battery scoping call,A004,D005,C008,Priya Natarajan,2026-11-29,Completed,Tony wants to cut demand charges further; Phase 1 PV performing 4% above estimate.
+T057,Meeting,In-home energy consultation,A024,D028,C034,Tom Becker,2026-11-29,Completed,Spouse wants to see financing options.
+T071,Email,Sent proposal & financing options,A027,D034,C037,Tom Becker,2026-11-29,Completed,Comparing with a competitor quote.
+T089,Call,Follow-up call,A031,D041,C044,Jordan Kim,2026-11-29,Completed,Customer asked about net metering (NEM 3.0).
+T009,Email,Inbound web form - carport solar at 4 campuses,A003,D003,C006,Elena Rossi,2026-11-30,Completed,Angela Moreno filled out the form. Mentions board-approved sustainability plan and Prop 39-style funding.
+T019,Email,Sent contract for 40 L2 chargers,A015,D012,C023,Lucia Ferreira,2026-11-30,Completed,
+T026,Call,Follow-up call,A017,D017,C025,Tom Becker,2026-11-30,Completed,Roof may need replacement in 5 yrs.
+T058,Email,Sent proposal & financing options,A024,D028,C034,Tom Becker,2026-11-30,Completed,Asked about the 25-year warranty.
+T059,Meeting,In-home energy consultation,A024,D028,C034,Tom Becker,2026-11-30,Completed,Interested in battery for outages.
+T110,Task,Collect utility bills,A036,D050,C053,Jordan Kim,2026-11-30,Overdue,Roof may need replacement in 5 yrs.
+T008,Task,Schedule technician for inverter replacement,A002,D002,C004,Chris Mendoza,2026-12-01,Overdue,Waiting on warranty RMA from manufacturer.
+T016,Call,Pricing negotiation,A013,D010,C020,Lucia Ferreira,2026-12-01,Completed,Coral asked for 5% discount; Daniel approved 3%.
+T025,Email,Sent proposal & financing options,A017,D017,C025,Tom Becker,2026-12-01,Completed,Customer asked about net metering (NEM 3.0).
+T073,Call,Follow-up call,A027,D035,C037,Tom Becker,2026-12-02,Completed,Customer asked about net metering (NEM 3.0).
+T023,Task,Collect utility bills,A016,D016,C024,Tom Becker,2026-12-03,Open,Spouse wants to see financing options.
+T038,Email,Sent proposal & financing options,A021,D022,C030,Tom Becker,2026-12-03,Completed,Comparing with a competitor quote.
+T103,Task,Collect utility bills,A035,D048,C051,Tom Becker,2026-12-03,Open,Roof may need replacement in 5 yrs.
+T010,Task,Discovery call with Angela Moreno,A003,D003,C006,Priya Natarajan,2026-12-05,Open,Send calendar invite and K-12 case study.
+T012,Task,Book service bay walkthrough,A005,D004,C009,Lucia Ferreira,2026-12-06,Open,
+T024,Task,Collect utility bills,A016,D016,C024,Tom Becker,2026-12-07,Open,Interested in battery for outages.
+T028,Task,Collect utility bills,A017,D017,C025,Tom Becker,2026-12-09,Open,Customer asked about net metering (NEM 3.0).
+T087,Task,Collect utility bills,A031,D040,C044,Jordan Kim,2026-12-09,Open,Interested in battery for outages.
+T072,Task,Collect utility bills,A027,D034,C037,Tom Becker,2026-12-13,Open,Asked about the 25-year warranty.
+T088,Task,Collect utility bills,A031,D040,C044,Jordan Kim,2026-12-13,Open,Roof may need replacement in 5 yrs.
+T018,Task,Submit RFP response,A014,D011,C021,Priya Natarajan,2026-12-19,Open,"Due Dec 19, 2:00 PM PT. Needs bonding letter from Finance."

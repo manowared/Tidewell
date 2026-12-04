@@ -1,0 +1,41 @@
+account_id,account_name,type,industry,city,state,employees,annual_revenue,status,owner_id,owner,lead_source
+A001,Valley Fresh Packing Co.,Commercial,Food Processing,Fresno,CA,420,$85M,Prospect,U03,Priya Natarajan,Trade Show
+A002,Sierra Vista Medical Plaza,Commercial,Healthcare,Sacramento,CA,160,$40M,Customer,U03,Priya Natarajan,Referral
+A003,Golden Oak Unified School District,Public Sector,Education,Elk Grove,CA,2100,$210M,Prospect,U03,Priya Natarajan,Inbound - Website
+A004,Cascade Cold Storage,Commercial,Logistics,Stockton,CA,95,$22M,Customer,U03,Priya Natarajan,Outbound
+A005,Truckee Meadows Auto Group,Commercial,Car Dealership,Reno,NV,230,$140M,Prospect,U04,Lucia Ferreira,Partner
+A006,Pinecrest Hills Winery,Commercial,Agriculture,Placerville,CA,48,$9M,Customer,U03,Priya Natarajan,Referral
+A007,Harbor Lane Self Storage,Commercial,Real Estate,Modesto,CA,22,$6M,Prospect,U03,Priya Natarajan,Outbound
+A008,Basin Ridge Builders,Commercial,Construction,Reno,NV,140,$55M,Partner,U04,Lucia Ferreira,Partner
+A009,Clearwater Credit Union,Commercial,Financial Services,Roseville,CA,310,$60M,Prospect,U03,Priya Natarajan,Event
+A010,Northgate Industrial Park LLC,Commercial,Real Estate,Sparks,NV,30,$18M,Prospect,U04,Lucia Ferreira,Inbound - Website
+A011,Redwood Hollow Apartments,Commercial,Real Estate,Davis,CA,18,$7M,Churned,U03,Priya Natarajan,Outbound
+A012,Delta Grain Cooperative,Commercial,Agriculture,Lodi,CA,75,$31M,Customer,U03,Priya Natarajan,Trade Show
+A013,Silver State Fitness,Commercial,Fitness,Reno,NV,60,$8M,Prospect,U04,Lucia Ferreira,Inbound - Website
+A014,Fresno Metro Transit Depot,Public Sector,Transportation,Fresno,CA,380,$95M,Prospect,U03,Priya Natarajan,RFP
+A015,Lakeside Hotel & Conference,Commercial,Hospitality,South Lake Tahoe,CA,140,$28M,Prospect,U04,Lucia Ferreira,Event
+A016,Patel Household,Residential,Homeowner,Sacramento,CA,,,Prospect,U05,Tom Becker,Referral
+A017,Brooks Household,Residential,Homeowner,Folsom,CA,,,Prospect,U05,Tom Becker,Home Show
+A018,Silva Household,Residential,Homeowner,Elk Grove,CA,,,Customer,U05,Tom Becker,Inbound - Website
+A019,Sato Household,Residential,Homeowner,Sparks,NV,,,Prospect,U05,Tom Becker,Home Show
+A020,Hale Household,Residential,Homeowner,Sparks,NV,,,Customer,U05,Tom Becker,Google Ads
+A021,Delgado Household,Residential,Homeowner,Sacramento,CA,,,Prospect,U05,Tom Becker,Referral
+A022,Foster Household,Residential,Homeowner,Reno,NV,,,Customer,U05,Tom Becker,Referral
+A023,Hughes Household,Residential,Homeowner,Folsom,CA,,,Customer,U05,Tom Becker,Inbound - Website
+A024,Yates Household,Residential,Homeowner,Reno,NV,,,Prospect,U05,Tom Becker,Inbound - Website
+A025,Ramirez Household,Residential,Homeowner,Sparks,NV,,,Customer,U05,Tom Becker,Google Ads
+A026,Grant Household,Residential,Homeowner,Clovis,CA,,,Prospect,U06,Jordan Kim,Home Show
+A027,Yates Household,Residential,Homeowner,Reno,NV,,,Prospect,U05,Tom Becker,Inbound - Website
+A028,Duarte Household,Residential,Homeowner,Fresno,CA,,,Prospect,U06,Jordan Kim,Inbound - Website
+A029,Sato Household,Residential,Homeowner,Folsom,CA,,,Customer,U05,Tom Becker,Google Ads
+A030,Vance Household,Residential,Homeowner,Reno,NV,,,Customer,U05,Tom Becker,Door-to-Door Event
+A031,Duarte Household,Residential,Homeowner,Clovis,CA,,,Prospect,U06,Jordan Kim,Inbound - Website
+A032,Park Household,Residential,Homeowner,Roseville,CA,,,Customer,U05,Tom Becker,Referral
+A033,Ramirez Household,Residential,Homeowner,Elk Grove,CA,,,Customer,U05,Tom Becker,Home Show
+A034,Duarte Household,Residential,Homeowner,Reno,NV,,,Prospect,U05,Tom Becker,Inbound - Website
+A035,Vance Household,Residential,Homeowner,Sacramento,CA,,,Prospect,U05,Tom Becker,Google Ads
+A036,Nguyen Household,Residential,Homeowner,Fresno,CA,,,Prospect,U06,Jordan Kim,Home Show
+A037,Hale Household,Residential,Homeowner,Reno,NV,,,Customer,U05,Tom Becker,Google Ads
+A038,Ibarra Household,Residential,Homeowner,Davis,CA,,,Customer,U05,Tom Becker,Referral
+A039,Kaur Household,Residential,Homeowner,Sparks,NV,,,Customer,U05,Tom Becker,Home Show
+A040,Ibarra Household,Residential,Homeowner,Elk Grove,CA,,,Customer,U05,Tom Becker,Referral

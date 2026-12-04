@@ -1,0 +1,8 @@
+project_id,customer,account_id,type,system,phase,crew,start_date,target_pto,status,notes
+P-2026-311,Delta Grain Cooperative,A012,Commercial,300 kW ground-mount PV,Permitting,Fresno Crew B,2027-01-12,2027-03-05,On Track,Permit approved; county pre-construction site inspection moved to Jan 9
+P-2026-298,Pinecrest Hills Winery,A006,Commercial,280 kWh BESS add-on,PTO,Sacramento Crew A,2026-10-20,2026-12-10,On Track,Awaiting utility PTO letter
+P-2026-305,Cascade Cold Storage,A004,Commercial,Phase 1 monitoring upgrade,Installation,Sacramento Crew C,2026-11-30,2026-12-18,At Risk,Gateway backorder - ETA Dec 9
+P-2026-322,Basin Ridge Builders - Lot 14,A008,Residential (builder),4.5 kW PV,Engineering,Reno Crew A,2027-01-05,2027-02-15,On Track,First home under builder pilot
+P-2026-318,Lakeside Hotel & Conference,A015,Commercial,40 x L2 chargers,Pre-contract,Reno Crew B,2027-01-20,2027-03-01,Pending Contract,Contract sent Nov 30
+P-2026-290,Residential - Sacramento batch Nov,—,Residential,11 systems avg 7.8 kW,Installation,Sacramento Crews A-D,2026-11-10,2026-12-30,On Track,7 of 11 installed
+P-2026-301,Residential - Fresno batch Nov,—,Residential,6 systems avg 8.4 kW,Inspection,Fresno Crew A,2026-11-04,2026-12-20,Delayed,Clovis inspector backlog ~2 weeks

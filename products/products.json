@@ -1,0 +1,15 @@
+{
+  "price_book_effective": "2026-10-01",
+  "currency": "USD",
+  "products": [
+    {"sku": "RES-PV", "name": "Residential Solar PV System", "category": "Residential", "unit": "per W", "list_price": 2.95},
+    {"sku": "RES-BAT", "name": "Home Battery 13.5 kWh", "category": "Residential", "unit": "each", "list_price": 14500},
+    {"sku": "MON-RES", "name": "Home Monitoring Subscription", "category": "Service", "unit": "per month", "list_price": 15},
+    {"sku": "COM-PV", "name": "Commercial Rooftop / Carport PV", "category": "Commercial", "unit": "per W", "list_price": 2.10, "carport_price": 2.85},
+    {"sku": "COM-BESS", "name": "Commercial Battery Storage", "category": "Commercial", "unit": "per kWh", "list_price": 650, "minimum_kwh": 200},
+    {"sku": "EV-L2", "name": "Level 2 EV Charger (installed)", "category": "EV Charging", "unit": "each", "list_price": 2400},
+    {"sku": "EV-DCFC", "name": "DC Fast Charger 150 kW (installed)", "category": "EV Charging", "unit": "each", "list_price": 68000},
+    {"sku": "OM-BASIC", "name": "O&M Plan - Basic", "category": "Service", "unit": "per kW per year", "list_price": 18},
+    {"sku": "OM-PREM", "name": "O&M Plan - Premium", "category": "Service", "unit": "per kW per year", "list_price": 32}
+  ]
+}

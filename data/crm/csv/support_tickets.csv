@@ -1,0 +1,28 @@
+ticket_id,account_id,subject,category,priority,status,owner,opened,resolved,csat,notes
+S-1058,A033,Squirrel damage to wiring,Hardware Fault,High,Open,Chris Mendoza,2026-12-02,,,
+S-1044,A012,Permit inspection date change,Scheduling,Medium,Open,Chris Mendoza,2026-12-01,,,County moved the pre-construction site inspection to Jan 9 (install starts Jan 12).
+S-1042,A002,Inverter 3 offline - production down ~25%,Hardware Fault,Urgent,Escalated,Chris Mendoza,2026-11-26,,,Second inverter fault this year. RMA requested from manufacturer. Renewal (D002) pending.
+S-1059,A030,Battery error code E-104,Hardware Fault,High,Resolved,Chris Mendoza,2026-11-24,2026-11-28,4,
+S-1038,A002,Monitoring portal shows gaps in data,Monitoring,Medium,Open,Chris Mendoza,2026-11-18,,,Gateway firmware update scheduled.
+S-1065,A020,Squirrel damage to wiring,Hardware Fault,High,Open,Chris Mendoza,2026-11-12,,,
+S-1053,A023,Net metering credit question,Billing,Medium,In Progress,Chris Mendoza,2026-11-04,,,
+S-1063,A023,Roof leak near conduit penetration,Workmanship,Urgent,Open,Chris Mendoza,2026-11-04,,,
+S-1031,A004,Request for Phase 1 performance report,Request,Low,Resolved,Nadia Haddad,2026-11-03,2026-11-05,5,Report sent. PV at 104% of modeled production.
+S-1027,A006,Battery not discharging during peak,Hardware Fault,High,Resolved,Chris Mendoza,2026-10-24,2026-10-28,4,TOU schedule misconfigured after utility rate change. Fixed remotely.
+S-1054,A030,App not showing production,Monitoring,Low,Open,Chris Mendoza,2026-10-24,,,
+S-1061,A038,Net metering credit question,Billing,Medium,Open,Chris Mendoza,2026-10-24,,,
+S-1066,A018,App not showing production,Monitoring,Low,In Progress,Chris Mendoza,2026-10-23,,,
+S-1055,A039,Net metering credit question,Billing,Medium,Waiting on Customer,Chris Mendoza,2026-10-15,,,
+S-1046,A025,Roof leak near conduit penetration,Workmanship,Urgent,In Progress,Chris Mendoza,2026-10-11,,,
+S-1047,A032,Billing question about monitoring fee,Billing,Low,Resolved,Chris Mendoza,2026-10-06,2026-10-12,5,
+S-1045,A020,Battery error code E-104,Hardware Fault,High,Waiting on Customer,Chris Mendoza,2026-10-01,,,
+S-1056,A040,Battery error code E-104,Hardware Fault,High,Waiting on Customer,Chris Mendoza,2026-10-01,,,
+S-1051,A029,Inverter beeping,Hardware Fault,Medium,In Progress,Chris Mendoza,2026-09-24,,,
+S-1060,A037,Net metering credit question,Billing,Medium,Resolved,Chris Mendoza,2026-09-11,2026-09-16,2,
+S-1064,A030,Panel cleaning request,Request,Low,Open,Chris Mendoza,2026-08-28,,,
+S-1049,A040,Roof leak near conduit penetration,Workmanship,Urgent,Resolved,Chris Mendoza,2026-08-20,2026-08-24,2,
+S-1048,A037,Battery error code E-104,Hardware Fault,High,Resolved,Chris Mendoza,2026-08-15,2026-08-21,4,
+S-1050,A037,Squirrel damage to wiring,Hardware Fault,High,Resolved,Chris Mendoza,2026-08-15,2026-08-23,4,
+S-1057,A022,Inverter beeping,Hardware Fault,Medium,Resolved,Chris Mendoza,2026-08-14,2026-08-21,5,
+S-1062,A040,Squirrel damage to wiring,Hardware Fault,High,Resolved,Chris Mendoza,2026-08-14,2026-08-23,5,
+S-1052,A030,Squirrel damage to wiring,Hardware Fault,High,Resolved,Chris Mendoza,2026-08-06,2026-08-09,5,

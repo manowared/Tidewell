@@ -1,0 +1,58 @@
+contact_id,account_id,account_name,first_name,last_name,title,buying_role,email,phone,primary_contact
+C001,A001,Valley Fresh Packing Co.,Rick,Holloway,Director of Facilities,Decision Maker,rick.holloway@valley.example,(555) 721-9085,Yes
+C002,A001,Valley Fresh Packing Co.,Dana,Whitfield,CFO,Economic Buyer,dana.whitfield@valley.example,(555) 293-1771,No
+C003,A001,Valley Fresh Packing Co.,Sam,Ortiz,Plant Engineer,Technical Evaluator,sam.ortiz@valley.example,(555) 312-3504,No
+C004,A002,Sierra Vista Medical Plaza,Helen,Brandt,Facilities Manager,Primary Contact,helen.brandt@sierra.example,(555) 842-3621,Yes
+C005,A002,Sierra Vista Medical Plaza,Victor,Lam,COO,Economic Buyer,victor.lam@sierra.example,(555) 896-7916,No
+C006,A003,Golden Oak Unified School District,Angela,Moreno,Director of Sustainability,Champion,angela.moreno@golden.example,(555) 810-2040,Yes
+C007,A003,Golden Oak Unified School District,Greg,Pham,"Assistant Superintendent, Business Services",Economic Buyer,greg.pham@golden.example,(555) 594-7252,No
+C008,A004,Cascade Cold Storage,Tony,Russo,Operations Manager,Primary Contact,tony.russo@cascade.example,(555) 810-8668,Yes
+C009,A005,Truckee Meadows Auto Group,Kara,Jensen,General Manager,Decision Maker,kara.jensen@truckee.example,(555) 741-5119,Yes
+C010,A005,Truckee Meadows Auto Group,Will,Stroud,Fixed Ops Director,Influencer,will.stroud@truckee.example,(555) 766-1188,No
+C011,A006,Pinecrest Hills Winery,Isabel,Marchetti,Owner,Decision Maker,isabel.marchetti@pinecrest.example,(555) 896-2876,Yes
+C012,A007,Harbor Lane Self Storage,Neil,Barker,Owner,Decision Maker,neil.barker@harbor.example,(555) 898-9797,Yes
+C013,A008,Basin Ridge Builders,Shane,McAllister,VP Preconstruction,Partner Contact,shane.mcallister@basin.example,(555) 473-6573,Yes
+C014,A008,Basin Ridge Builders,Tara,Quinn,Project Manager,Partner Contact,tara.quinn@basin.example,(555) 314-5808,No
+C015,A009,Clearwater Credit Union,Monica,Feld,VP Facilities,Decision Maker,monica.feld@clearwater.example,(555) 645-3591,Yes
+C016,A009,Clearwater Credit Union,Arjun,Mehta,CFO,Economic Buyer,arjun.mehta@clearwater.example,(555) 664-1053,No
+C017,A010,Northgate Industrial Park LLC,Dale,Ferris,Managing Partner,Decision Maker,dale.ferris@northgate.example,(555) 469-9201,Yes
+C018,A011,Redwood Hollow Apartments,Joy,Whitman,Property Manager,Former Contact,joy.whitman@redwood.example,(555) 382-9317,Yes
+C019,A012,Delta Grain Cooperative,Ben,Larsen,General Manager,Decision Maker,ben.larsen@delta.example,(555) 308-5889,Yes
+C020,A013,Silver State Fitness,Coral,Diaz,Owner,Decision Maker,coral.diaz@silver.example,(555) 854-9317,Yes
+C021,A014,Fresno Metro Transit Depot,Raymond,Ochoa,Fleet Electrification Lead,Champion,raymond.ochoa@fresno.example,(555) 823-4258,Yes
+C022,A014,Fresno Metro Transit Depot,Lisa,Tran,Procurement Officer,Procurement,lisa.tran@fresno.example,(555) 356-7126,No
+C023,A015,Lakeside Hotel & Conference,Peter,Kowalski,Director of Engineering,Decision Maker,peter.kowalski@lakeside.example,(555) 365-9837,Yes
+C024,A016,Patel Household,Omar,Patel,Homeowner,Decision Maker,omar.patel68@mail.example,(555) 200-6310,Yes
+C025,A017,Brooks Household,Emily,Brooks,Homeowner,Decision Maker,emily.brooks47@mail.example,(555) 514-4923,Yes
+C026,A017,Brooks Household,Paul,Brooks,Homeowner,Co-Decision Maker,paul.brooks@mail.example,(555) 780-2290,No
+C027,A018,Silva Household,David,Silva,Homeowner,Decision Maker,david.silva94@mail.example,(555) 697-2133,Yes
+C028,A019,Sato Household,Hannah,Sato,Homeowner,Decision Maker,hannah.sato99@mail.example,(555) 328-3103,Yes
+C029,A020,Hale Household,Hannah,Hale,Homeowner,Decision Maker,hannah.hale22@mail.example,(555) 471-9645,Yes
+C030,A021,Delgado Household,Rachel,Delgado,Homeowner,Decision Maker,rachel.delgado28@mail.example,(555) 752-4295,Yes
+C031,A022,Foster Household,Hector,Foster,Homeowner,Decision Maker,hector.foster86@mail.example,(555) 865-7118,Yes
+C032,A023,Hughes Household,Carlos,Hughes,Homeowner,Decision Maker,carlos.hughes58@mail.example,(555) 323-5061,Yes
+C033,A023,Hughes Household,Marcus,Hughes,Homeowner,Co-Decision Maker,marcus.hughes@mail.example,(555) 221-4770,No
+C034,A024,Yates Household,Derek,Yates,Homeowner,Decision Maker,derek.yates29@mail.example,(555) 207-2163,Yes
+C035,A025,Ramirez Household,Sarah,Ramirez,Homeowner,Decision Maker,sarah.ramirez30@mail.example,(555) 269-1514,Yes
+C036,A026,Grant Household,David,Grant,Homeowner,Decision Maker,david.grant66@mail.example,(555) 443-5562,Yes
+C037,A027,Yates Household,Robert,Yates,Homeowner,Decision Maker,robert.yates70@mail.example,(555) 335-8744,Yes
+C038,A027,Yates Household,Mei,Yates,Homeowner,Co-Decision Maker,mei.yates@mail.example,(555) 616-4119,No
+C039,A028,Duarte Household,Emily,Duarte,Homeowner,Decision Maker,emily.duarte13@mail.example,(555) 874-8062,Yes
+C040,A028,Duarte Household,Rachel,Duarte,Homeowner,Co-Decision Maker,rachel.duarte@mail.example,(555) 678-1887,No
+C041,A029,Sato Household,Rosa,Sato,Homeowner,Decision Maker,rosa.sato84@mail.example,(555) 861-2612,Yes
+C042,A029,Sato Household,Julia,Sato,Homeowner,Co-Decision Maker,julia.sato@mail.example,(555) 547-2790,No
+C043,A030,Vance Household,Grace,Vance,Homeowner,Decision Maker,grace.vance25@mail.example,(555) 394-9786,Yes
+C044,A031,Duarte Household,Rachel,Duarte,Homeowner,Decision Maker,rachel.duarte24@mail.example,(555) 485-8579,Yes
+C045,A031,Duarte Household,Sofia,Duarte,Homeowner,Co-Decision Maker,sofia.duarte@mail.example,(555) 277-8260,No
+C046,A032,Park Household,Leah,Park,Homeowner,Decision Maker,leah.park71@mail.example,(555) 300-1828,Yes
+C047,A033,Ramirez Household,Hannah,Ramirez,Homeowner,Decision Maker,hannah.ramirez2@mail.example,(555) 295-4872,Yes
+C048,A033,Ramirez Household,Mei,Ramirez,Homeowner,Co-Decision Maker,mei.ramirez@mail.example,(555) 692-4502,No
+C049,A034,Duarte Household,Nina,Duarte,Homeowner,Decision Maker,nina.duarte52@mail.example,(555) 260-3697,Yes
+C050,A034,Duarte Household,Hector,Duarte,Homeowner,Co-Decision Maker,hector.duarte@mail.example,(555) 471-8454,No
+C051,A035,Vance Household,Linda,Vance,Homeowner,Decision Maker,linda.vance55@mail.example,(555) 769-8973,Yes
+C052,A035,Vance Household,Linda,Vance,Homeowner,Co-Decision Maker,linda.vance@mail.example,(555) 422-1958,No
+C053,A036,Nguyen Household,Derek,Nguyen,Homeowner,Decision Maker,derek.nguyen95@mail.example,(555) 755-1998,Yes
+C054,A037,Hale Household,Sarah,Hale,Homeowner,Decision Maker,sarah.hale7@mail.example,(555) 798-8811,Yes
+C055,A038,Ibarra Household,Nina,Ibarra,Homeowner,Decision Maker,nina.ibarra68@mail.example,(555) 361-1931,Yes
+C056,A039,Kaur Household,David,Kaur,Homeowner,Decision Maker,david.kaur24@mail.example,(555) 270-2113,Yes
+C057,A040,Ibarra Household,Grace,Ibarra,Homeowner,Decision Maker,grace.ibarra52@mail.example,(555) 322-5033,Yes

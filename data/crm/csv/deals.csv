@@ -1,0 +1,57 @@
+deal_id,account_id,deal_name,stage,amount,close_date,owner,products,system_size,created_date,last_activity,next_step,lost_reason,competitor
+D001,A001,Valley Fresh - 1.2 MW Rooftop PV + 2 MWh BESS,Negotiation,3820000,2026-12-28,Priya Natarajan,COM-PV + COM-BESS,"1,200 kW / 2,000 kWh",2026-07-16,2026-11-09,Send revised PPA vs. cash comparison to CFO,,SunPeak Energy
+D002,A002,Sierra Vista - O&M Premium Renewal (3 yr),Contract Sent,86400,2026-12-31,Nadia Haddad,OM-PREM,900 kW,2026-10-19,2026-11-21,Resolve open inverter ticket before renewal signature,,
+D003,A003,Golden Oak USD - Solar Carports at 4 Campuses,Qualification,5400000,2027-05-02,Priya Natarajan,COM-PV + EV-L2,"2,400 kW + 40 chargers",2026-11-30,2026-12-02,Discovery call with Director of Sustainability,,
+D004,A005,Truckee Meadows Auto - DCFC Hub + Carport PV,Proposal Sent,1180000,2027-01-17,Lucia Ferreira,EV-DCFC + COM-PV,6 DCFC + 300 kW,2026-10-04,2026-11-27,Walkthrough of service bays with Fixed Ops Director,,
+D005,A004,Cascade Cold Storage - Phase 2 Battery,Site Assessment,910000,2027-02-11,Priya Natarajan,COM-BESS,"1,400 kWh",2026-11-13,2026-11-29,Pull 12 months of interval data from utility,,
+D006,A007,Harbor Lane - Rooftop PV,Closed Lost,410000,2026-11-03,Priya Natarajan,COM-PV,195 kW,2026-08-05,2026-10-29,,Price - went with lower bid,BrightGrid Solar
+D007,A009,Clearwater CU - 5 Branch Rooftops,Proposal Sent,1350000,2027-02-01,Priya Natarajan,COM-PV,640 kW,2026-10-14,2026-11-24,Board presentation scheduled,,SunPeak Energy
+D008,A010,Northgate Industrial - Tenant Solar Program,Qualification,2200000,2027-04-02,Lucia Ferreira,COM-PV,"1,050 kW",2026-11-23,2026-11-23,Confirm roof structural reports,,
+D009,A012,Delta Grain - Ag Pump Solar Expansion,Closed Won,640000,2026-11-15,Priya Natarajan,COM-PV,300 kW,2026-08-15,2026-11-15,Kickoff with Operations,,
+D010,A013,Silver State Fitness - Rooftop PV + L2 Chargers,Negotiation,265000,2026-12-23,Lucia Ferreira,COM-PV + EV-L2,90 kW + 6 chargers,2026-10-24,2026-12-01,Final pricing sign-off,,
+D011,A014,Fresno Metro Transit - Depot Charging RFP,Site Assessment,4100000,2027-03-08,Priya Natarajan,EV-DCFC + COM-BESS,20 DCFC + 3 MWh,2026-11-03,2026-11-26,RFP response due Dec 19,,Voltway Infrastructure
+D012,A015,Lakeside Hotel - Guest EV Charging,Contract Sent,96000,2026-12-13,Lucia Ferreira,EV-L2,40 chargers,2026-10-29,2026-11-30,Awaiting countersignature,,
+D013,A006,Pinecrest Hills - Winery Battery Add-on,Closed Won,182000,2026-10-04,Priya Natarajan,COM-BESS,280 kWh,2026-07-26,2026-10-04,,,
+D014,A011,Redwood Hollow - O&M Renewal,Closed Lost,21600,2026-09-04,Nadia Haddad,OM-BASIC,120 kW,2026-07-06,2026-08-30,,Sold the property,
+D015,A008,Basin Ridge - Builder Partnership (New Homes),Negotiation,780000,2027-01-12,Lucia Ferreira,RES-PV,60 homes x 4.5 kW,2026-09-24,2026-11-28,Legal review of master services agreement,,
+D016,A016,Patel - 6.1 kW PV,Negotiation,18000.0,2027-01-19,Tom Becker,RES-PV,6.1 kW,2026-11-25,2026-12-03,Confirm financing approval,,BrightGrid Solar
+D017,A017,Brooks - 6.4 kW PV,Proposal Sent,18900.0,2026-12-19,Tom Becker,RES-PV,6.4 kW,2026-11-24,2026-12-03,Review proposal and financing options,,SunPeak Energy
+D018,A018,Silva - 7.0 kW PV + Battery,Closed Won,35200.0,2026-05-24,Tom Becker,RES-PV + RES-BAT,7.0 kW + 13.5 kWh,2026-04-25,2026-05-24,Handoff to Install team,,
+D019,A019,Sato - 6.6 kW PV,Closed Lost,19500.0,2026-09-11,Tom Becker,RES-PV,6.6 kW,2026-06-27,2026-09-11,,Price,HomeVolt Direct
+D020,A020,Hale - 6.2 kW PV,Closed Won,18300.0,2026-07-06,Tom Becker,RES-PV,6.2 kW,2026-06-04,2026-07-06,Handoff to Install team,,
+D021,A020,Hale - 10.7 kW PV + Battery,Closed Won,46100.0,2026-06-27,Tom Becker,RES-PV + RES-BAT,10.7 kW + 13.5 kWh,2026-04-25,2026-06-27,Handoff to Install team,,
+D022,A021,Delgado - 6.9 kW PV,Site Assessment,20400.0,2027-02-10,Tom Becker,RES-PV,6.9 kW,2026-11-30,2026-12-03,Book roof & panel inspection,,
+D023,A021,Delgado - 11.3 kW PV + Battery,Proposal Sent,47800.0,2026-12-26,Tom Becker,RES-PV + RES-BAT,11.3 kW + 13.5 kWh,2026-10-22,2026-11-08,Review proposal and financing options,,BrightGrid Solar
+D024,A022,Foster - 9.4 kW PV + Battery,Closed Won,42200.0,2026-11-14,Tom Becker,RES-PV + RES-BAT,9.4 kW + 13.5 kWh,2026-10-13,2026-11-14,Handoff to Install team,,
+D025,A022,Foster - 12.1 kW PV,Closed Won,35700.0,2026-09-03,Tom Becker,RES-PV,12.1 kW,2026-07-06,2026-09-03,Handoff to Install team,,
+D026,A023,Hughes - 9.6 kW PV + Battery,Closed Won,42800.0,2026-09-14,Tom Becker,RES-PV + RES-BAT,9.6 kW + 13.5 kWh,2026-08-18,2026-09-14,Handoff to Install team,,
+D027,A023,Hughes - 8.1 kW PV,Closed Won,23900.0,2026-10-29,Tom Becker,RES-PV,8.1 kW,2026-09-12,2026-10-29,Handoff to Install team,,
+D028,A024,Yates - 10.2 kW PV + Battery,Negotiation,44600.0,2027-01-31,Tom Becker,RES-PV + RES-BAT,10.2 kW + 13.5 kWh,2026-11-28,2026-12-03,Confirm financing approval,,BrightGrid Solar
+D029,A024,Yates - 11.6 kW PV,Closed Lost,34200.0,2026-10-07,Tom Becker,RES-PV,11.6 kW,2026-09-11,2026-10-07,,Decided to wait,
+D030,A025,Ramirez - 11.5 kW PV,Closed Won,33900.0,2026-07-05,Tom Becker,RES-PV,11.5 kW,2026-05-31,2026-07-05,Handoff to Install team,,
+D031,A025,Ramirez - 8.2 kW PV + Battery,Closed Won,38700.0,2026-03-23,Tom Becker,RES-PV + RES-BAT,8.2 kW + 13.5 kWh,2026-02-12,2026-03-23,Handoff to Install team,,
+D032,A026,Grant - 8.7 kW PV + Battery,Closed Lost,40200.0,2026-10-30,Jordan Kim,RES-PV + RES-BAT,8.7 kW + 13.5 kWh,2026-09-21,2026-10-30,,Went with competitor,
+D033,A026,Grant - 7.8 kW PV,Closed Lost,23000.0,2026-10-24,Jordan Kim,RES-PV,7.8 kW,2026-09-07,2026-10-24,,HOA rejected,HomeVolt Direct
+D034,A027,Yates - 6.3 kW PV,Site Assessment,18600.0,2027-01-12,Tom Becker,RES-PV,6.3 kW,2026-11-28,2026-12-03,Book roof & panel inspection,,
+D035,A027,Yates - 7.9 kW PV,Proposal Sent,23300.0,2027-02-13,Tom Becker,RES-PV,7.9 kW,2026-11-19,2026-12-03,Review proposal and financing options,,BrightGrid Solar
+D036,A028,Duarte - 10.5 kW PV + Battery,Closed Lost,45500.0,2026-09-21,Jordan Kim,RES-PV + RES-BAT,10.5 kW + 13.5 kWh,2026-07-15,2026-09-21,,Decided to wait,
+D037,A029,Sato - 10.1 kW PV + Battery,Closed Won,44300.0,2026-06-11,Tom Becker,RES-PV + RES-BAT,10.1 kW + 13.5 kWh,2026-04-05,2026-06-11,Handoff to Install team,,
+D038,A030,Vance - 7.6 kW PV + Battery,Closed Won,36900.0,2026-04-23,Tom Becker,RES-PV + RES-BAT,7.6 kW + 13.5 kWh,2026-03-09,2026-04-23,Handoff to Install team,,
+D039,A030,Vance - 10.4 kW PV,Closed Won,30700.0,2026-08-12,Tom Becker,RES-PV,10.4 kW,2026-06-22,2026-08-12,Handoff to Install team,,
+D040,A031,Duarte - 11.8 kW PV,Proposal Sent,34800.0,2026-12-10,Jordan Kim,RES-PV,11.8 kW,2026-10-27,2026-11-15,Review proposal and financing options,,BrightGrid Solar
+D041,A031,Duarte - 8.5 kW PV,Contract Sent,25100.0,2027-02-07,Jordan Kim,RES-PV,8.5 kW,2026-11-17,2026-12-01,Follow up on e-signature,,
+D042,A032,Park - 12.2 kW PV,Closed Won,36000.0,2025-12-16,Tom Becker,RES-PV,12.2 kW,2025-11-16,2025-12-16,Handoff to Install team,,
+D043,A032,Park - 9.1 kW PV,Closed Won,26800.0,2026-05-31,Tom Becker,RES-PV,9.1 kW,2026-05-01,2026-05-31,Handoff to Install team,,
+D044,A033,Ramirez - 7.1 kW PV + Battery,Closed Won,35400.0,2026-11-06,Tom Becker,RES-PV + RES-BAT,7.1 kW + 13.5 kWh,2026-10-10,2026-11-06,Handoff to Install team,,
+D045,A033,Ramirez - 12.4 kW PV,Closed Won,36600.0,2025-10-21,Tom Becker,RES-PV,12.4 kW,2025-09-22,2025-10-21,Handoff to Install team,,
+D046,A034,Duarte - 9.9 kW PV + Battery,Closed Lost,43700.0,2026-09-26,Tom Becker,RES-PV + RES-BAT,9.9 kW + 13.5 kWh,2026-08-07,2026-09-26,,Went with competitor,SunPeak Energy
+D047,A035,Vance - 11.5 kW PV,Closed Lost,33900.0,2026-10-31,Tom Becker,RES-PV,11.5 kW,2026-09-25,2026-10-31,,HOA rejected,SunPeak Energy
+D048,A035,Vance - 9.4 kW PV,Qualification,27700.0,2026-12-27,Tom Becker,RES-PV,9.4 kW,2026-10-12,2026-11-11,Schedule home energy consult,,HomeVolt Direct
+D049,A036,Nguyen - 11.7 kW PV,Closed Lost,34500.0,2026-09-25,Jordan Kim,RES-PV,11.7 kW,2026-08-04,2026-09-25,,HOA rejected,BrightGrid Solar
+D050,A036,Nguyen - 10.7 kW PV,Site Assessment,31600.0,2027-01-10,Jordan Kim,RES-PV,10.7 kW,2026-10-24,2026-11-11,Book roof & panel inspection,,
+D051,A037,Hale - 7.4 kW PV + Battery,Closed Won,36300.0,2026-06-25,Tom Becker,RES-PV + RES-BAT,7.4 kW + 13.5 kWh,2026-05-16,2026-06-25,Handoff to Install team,,
+D052,A037,Hale - 7.9 kW PV,Closed Won,23300.0,2026-10-08,Tom Becker,RES-PV,7.9 kW,2026-09-05,2026-10-08,Handoff to Install team,,
+D053,A038,Ibarra - 10.4 kW PV,Closed Won,30700.0,2026-10-17,Tom Becker,RES-PV,10.4 kW,2026-08-27,2026-10-17,Handoff to Install team,,
+D054,A039,Kaur - 8.8 kW PV + Battery,Closed Won,40500.0,2026-04-17,Tom Becker,RES-PV + RES-BAT,8.8 kW + 13.5 kWh,2026-02-27,2026-04-17,Handoff to Install team,,
+D055,A040,Ibarra - 5.6 kW PV,Closed Won,16500.0,2026-01-28,Tom Becker,RES-PV,5.6 kW,2025-12-10,2026-01-28,Handoff to Install team,,
+D056,A040,Ibarra - 5.5 kW PV + Battery,Closed Won,30700.0,2025-10-29,Tom Becker,RES-PV + RES-BAT,5.5 kW + 13.5 kWh,2025-09-10,2025-10-29,Handoff to Install team,,
