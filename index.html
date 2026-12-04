@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tidewell Solar &amp; Storage — Solar, Battery Storage &amp; EV Charging in Northern California and Nevada</title>
+<meta name="description" content="Tidewell Solar & Storage designs, installs and maintains solar, battery storage and EV charging for homes, businesses and public agencies in Northern California and Northern Nevada. (Fictional demo company.)">
+<link rel="icon" href="marketing/logo/tidewell-icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --teal:#1F4E5F; --teal-dark:#163a47; --amber:#F2A541; --amber-text:#9A5B0E;
+    --mist:#E8F1F2; --ink:#2B2B2B; --muted:#55636a; --line:#D5E2E4; --white:#fff;
+    --radius:14px; --max:1160px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:Inter,Arial,sans-serif;color:var(--ink);line-height:1.6;background:#fff}
+  h1,h2,h3{font-family:Montserrat,Arial,sans-serif;color:var(--teal);line-height:1.15;margin:0 0 .5em}
+  h1{font-size:clamp(2.2rem,5vw,3.6rem);letter-spacing:-.02em}
+  h2{font-size:clamp(1.7rem,3.2vw,2.4rem);letter-spacing:-.01em}
+  h3{font-size:1.2rem}
+  p{margin:0 0 1em}
+  a{color:var(--teal)}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+  .eyebrow{font-family:Montserrat,Arial,sans-serif;font-weight:700;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;color:var(--amber-text);margin-bottom:.8em}
+  section{padding:88px 0}
+  .btn{display:inline-block;font-weight:600;text-decoration:none;padding:14px 24px;border-radius:10px;min-height:44px}
+  .btn-primary{background:var(--amber);color:#1d1d1d}
+  .btn-primary:hover{background:#e8932a}
+  .btn-ghost{border:2px solid var(--white);color:var(--white)}
+  .btn-ghost:hover{background:rgba(255,255,255,.1)}
+  .btn-teal{background:var(--teal);color:#fff}
+  .btn-teal:hover{background:var(--teal-dark)}
+
+  /* header */
+  header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:72px;flex-wrap:wrap}
+  .nav img{height:44px;width:auto;display:block}
+  .nav ul{display:flex;flex-wrap:wrap;gap:4px 22px;list-style:none;margin:0;padding:0;align-items:center}
+  .nav ul a{text-decoration:none;font-weight:500;color:var(--ink);padding:10px 0;display:inline-block}
+  .nav ul a:hover{color:var(--teal)}
+  .nav ul a.btn{padding:10px 18px;color:#fff}
+  .nav ul a.btn:hover{color:#fff}
+  @media (max-width:700px){header{position:static}}
+
+  /* hero */
+  .hero{background:var(--teal);color:#fff;padding:96px 0 104px;position:relative;overflow:hidden}
+  .hero h1{color:#fff;max-width:14ch}
+  .hero p.lead{font-size:1.2rem;max-width:56ch;color:#dbe8ea}
+  .hero .eyebrow{color:var(--amber)}
+  .hero .ctas{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
+  .hero-grid{display:flex;flex-wrap:wrap;gap:48px;align-items:center}
+  .hero-copy{flex:999 1 520px}
+  .hero-art{flex:1 1 300px;display:flex;justify-content:center}
+  .hero-art svg{width:100%;max-width:340px;height:auto}
+  .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:20px;margin-top:64px;border-top:1px solid rgba(255,255,255,.2);padding-top:32px}
+  .stat b{display:block;font-family:Montserrat,Arial,sans-serif;font-size:2rem;color:var(--amber)}
+  .stat span{color:#dbe8ea;font-size:.95rem}
+
+  /* cards */
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:22px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:28px}
+  .card .icon{width:48px;height:48px;border-radius:12px;background:var(--mist);display:flex;align-items:center;justify-content:center;margin-bottom:16px}
+  .card .icon svg{width:26px;height:26px}
+  .card .price{font-weight:600;color:var(--amber-text);margin-top:auto}
+  .card ul{padding-left:18px;margin:0 0 1em}
+  .mist{background:var(--mist)}
+  .section-head{max-width:720px;margin-bottom:40px}
+  .section-head p{color:var(--muted);font-size:1.08rem}
+
+  /* why */
+  .why{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:28px}
+  .why div b{display:block;font-family:Montserrat,Arial,sans-serif;color:var(--teal);font-size:1.05rem;margin-bottom:4px}
+  .why div p{color:var(--muted);margin:0}
+
+  /* projects */
+  .project{display:flex;flex-direction:column}
+  .tag{display:inline-block;font-size:.78rem;font-weight:600;background:var(--mist);color:var(--teal);padding:4px 10px;border-radius:999px;margin-bottom:12px}
+  .project dl{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;margin:8px 0 0;font-size:.95rem}
+  .project dt{color:var(--muted)}
+  .project dd{margin:0;font-weight:600}
+
+  /* process */
+  .steps{counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px;list-style:none;padding:0;margin:0}
+  .steps li{counter-increment:s;background:#fff;border-radius:var(--radius);padding:22px;border:1px solid var(--line)}
+  .steps li::before{content:counter(s);display:inline-flex;width:34px;height:34px;border-radius:50%;background:var(--teal);color:#fff;font-weight:700;align-items:center;justify-content:center;margin-bottom:10px;font-family:Montserrat,Arial,sans-serif}
+  .steps b{display:block;color:var(--teal)}
+  .steps span{color:var(--muted);font-size:.95rem}
+
+  /* table */
+  .table-box{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius)}
+  table{border-collapse:collapse;width:100%;min-width:560px;font-size:.97rem}
+  th,td{text-align:left;padding:14px 18px;border-bottom:1px solid var(--line)}
+  th{background:var(--teal);color:#fff;font-weight:600}
+  tr:last-child td{border-bottom:0}
+
+  /* team */
+  .team{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px}
+  .person{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+  .avatar{width:52px;height:52px;border-radius:50%;background:var(--teal);color:#fff;font-family:Montserrat,Arial,sans-serif;font-weight:700;display:flex;align-items:center;justify-content:center;margin-bottom:12px}
+  .person b{display:block;color:var(--teal)}
+  .person span{color:var(--muted);font-size:.93rem}
+
+  /* resources */
+  .res{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+  .res a{display:block;text-decoration:none;background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px 20px;color:var(--ink)}
+  .res a:hover{border-color:var(--teal)}
+  .res a b{display:block;color:var(--teal);margin-bottom:2px}
+  .res a span{color:var(--muted);font-size:.92rem}
+
+  /* contact */
+  .contact{display:flex;flex-wrap:wrap;gap:40px}
+  .contact > div{flex:1 1 320px}
+  form{display:grid;gap:14px}
+  label{font-weight:600;font-size:.92rem;display:grid;gap:6px}
+  input,select,textarea{font:inherit;padding:12px 14px;border:1px solid #9fb3b8;border-radius:10px;min-height:44px;background:#fff;color:var(--ink)}
+  textarea{min-height:110px;resize:vertical}
+  .offices{display:grid;gap:14px}
+  .office{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+  .office b{color:var(--teal)}
+
+  footer{background:var(--teal);color:#cfdde0;padding:48px 0;font-size:.92rem}
+  footer a{color:#fff}
+  .foot{display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:flex-start}
+  .foot img{height:40px}
+  .demo-note{margin-top:28px;padding-top:20px;border-top:1px solid rgba(255,255,255,.15);color:#b9cbcf}
+  .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a href="#top" aria-label="Tidewell Solar &amp; Storage home"><img src="marketing/logo/tidewell-logo-primary.svg" alt="Tidewell Solar &amp; Storage"></a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#solutions">Solutions</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#resources">Resources</a></li>
+        <li><a class="btn btn-teal" href="#contact">Get a free assessment</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <div class="eyebrow">Solar · Battery storage · EV charging</div>
+        <h1>Make it. Store it. Use it.</h1>
+        <p class="lead">Tidewell designs, installs and maintains solar, battery storage and EV charging for homes, businesses and public agencies across Northern California and Northern Nevada. One local team, from first call to 25 years of service.</p>
+        <div class="ctas">
+          <a class="btn btn-primary" href="#contact">Get a free energy assessment</a>
+          <a class="btn btn-ghost" href="#solutions">Explore solutions</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <svg viewBox="0 0 120 120">
+          <g stroke="#F2A541" stroke-width="5" stroke-linecap="round"><line x1="60" y1="14" x2="60" y2="24"/><line x1="28" y1="27" x2="35" y2="34"/><line x1="92" y1="27" x2="85" y2="34"/><line x1="14" y1="58" x2="24" y2="58"/><line x1="106" y1="58" x2="96" y2="58"/></g>
+          <path d="M34 64 A26 26 0 0 1 86 64 Z" fill="#F2A541"/>
+          <g fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round"><path d="M16 76 q11 -8 22 0 t22 0 t22 0 t22 0"/><path d="M22 89 q9.5 -7 19 0 t19 0 t19 0 t19 0"/><path d="M30 102 q7.5 -6 15 0 t15 0 t15 0 t15 0"/></g>
+        </svg>
+      </div>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>4,100+</b><span>home systems installed</span></div>
+      <div class="stat"><b>210+</b><span>commercial projects</span></div>
+      <div class="stat"><b>47 MW</b><span>under O&amp;M contract</span></div>
+      <div class="stat"><b>2.4 days</b><span>average service response</span></div>
+      <div class="stat"><b>Since 2014</b><span>three local offices</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="solutions">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Solutions</div>
+      <h2>Clean power for every kind of roof, lot and fleet</h2>
+      <p>We handle site assessment, engineering, permitting, utility interconnection, installation and monitoring in-house. We don't subcontract installs — every crew is a Tidewell crew.</p>
+    </div>
+    <div class="grid">
+      <article class="card" id="residential">
+        <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#1F4E5F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-5h4v5"/></svg></div>
+        <h3>Residential solar &amp; batteries</h3>
+        <p>Lower your bill and keep the lights on in an outage. Under NEM 3.0, pairing solar with a battery lets you use your own power in the expensive evening hours.</p>
+        <ul><li>Typical system 6–10 kW</li><li>13.5 kWh whole-home battery</li><li>Free monitoring for 12 months</li></ul>
+      </article>
+      <article class="card" id="commercial">
+        <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#1F4E5F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="1"/><path d="M7 7V4h10v3"/><path d="M8 12h8M8 16h8"/></svg></div>
+        <h3>Commercial solar + storage</h3>
+        <p>Rooftop, carport and ground-mount systems with battery storage that cuts demand charges — often 25–40% of a commercial bill.</p>
+        <ul><li>Food processing &amp; cold storage</li><li>Agriculture, healthcare, real estate</li><li>Cash, loan or $0-down PPA</li></ul>
+      </article>
+      <article class="card" id="ev">
+        <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#1F4E5F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg></div>
+        <h3>EV charging</h3>
+        <p>Level 2 and 150 kW DC fast charging for dealerships, hotels, fleets, schools and transit — paired with storage so charging doesn't spike your bill.</p>
+        <ul><li>Networked dual-port Level 2</li><li>DC fast charging hubs</li><li>Fleet &amp; depot electrification</li></ul>
+      </article>
+      <article class="card" id="service">
+        <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#1F4E5F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4z"/></svg></div>
+        <h3>Service &amp; O&amp;M plans</h3>
+        <p>Remote monitoring, inspections, panel cleaning and fast repairs. Premium plans include a 90% production guarantee and 24-hour urgent response.</p>
+        <ul><li>Basic and Premium plans</li><li>Local technicians in every office</li><li>15-year workmanship warranty</li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="mist">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Why Tidewell</div>
+      <h2>One accountable team for 25 years</h2>
+    </div>
+    <div class="why">
+      <div><b>We install it ourselves</b><p>Our own crews in Sacramento, Fresno and Reno. No subcontractors.</p></div>
+      <div><b>Storage experts since 2017</b><p>We were installing batteries years before NEM 3.0 made them essential.</p></div>
+      <div><b>60+ ag &amp; cold-storage sites</b><p>We know packing seasons, blast freezers and demand charges.</p></div>
+      <div><b>15-year workmanship warranty</b><p>Including a roof-leak guarantee around every penetration we make.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Projects</div>
+      <h2>Recent work</h2>
+    </div>
+    <div class="grid">
+      <article class="card project">
+        <span class="tag">Agriculture · Lodi, CA</span>
+        <h3>Delta Grain Cooperative</h3>
+        <p>Ground-mount solar powering irrigation pumps and grain dryers, now expanding with a second phase.</p>
+        <dl><dt>Phase 1</dt><dd>2.1 MW PV (2024)</dd><dt>Phase 2</dt><dd>300 kW PV (2027)</dd></dl>
+      </article>
+      <article class="card project">
+        <span class="tag">Winery · Placerville, CA</span>
+        <h3>Pinecrest Hills Winery</h3>
+        <p>Our first battery-only commercial project in 2021, followed by a 280 kWh storage add-on in 2026 to shave peak demand during crush season.</p>
+        <dl><dt>Storage</dt><dd>280 kWh BESS</dd><dt>Use</dt><dd>Peak shaving</dd></dl>
+      </article>
+      <article class="card project">
+        <span class="tag">Cold storage · Stockton, CA</span>
+        <h3>Cascade Cold Storage</h3>
+        <p>Rooftop solar on a refrigerated warehouse, producing above its modeled estimate in its first year. Phase 2 storage now in design.</p>
+        <dl><dt>Performance</dt><dd>104% of model</dd><dt>Next</dt><dd>1.4 MWh battery</dd></dl>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="mist">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">How it works</div>
+      <h2>From first call to switch-on</h2>
+      <p>Most homes go from signed contract to Permission to Operate in about two months.</p>
+    </div>
+    <ol class="steps">
+      <li><b>Free assessment</b><span>We review 12 months of bills and your roof or site.</span></li>
+      <li><b>Design &amp; proposal</b><span>Savings, payback and financing options side by side.</span></li>
+      <li><b>Permits &amp; utility</b><span>We file every permit and interconnection application.</span></li>
+      <li><b>Installation</b><span>1–2 days for most homes; phased around your operations for businesses.</span></li>
+      <li><b>Switch-on &amp; service</b><span>Inspection, utility approval, then monitoring for the life of the system.</span></li>
+    </ol>
+  </div>
+</section>
+
+<section id="pricing">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Pricing</div>
+      <h2>Transparent starting prices</h2>
+      <p>Installed list prices before incentives. Your proposal will reflect your site, equipment and any volume discount.</p>
+    </div>
+    <div class="table-box">
+      <table>
+        <thead><tr><th scope="col">Product</th><th scope="col">Starting price</th><th scope="col">Notes</th></tr></thead>
+        <tbody>
+          <tr><td>Residential solar</td><td>$2.95 / watt</td><td>410 W panels, microinverters</td></tr>
+          <tr><td>Home battery 13.5 kWh</td><td>$14,500</td><td>Whole-home backup</td></tr>
+          <tr><td>Commercial rooftop solar</td><td>$2.10 / watt</td><td>Volume discounts from 250 kW</td></tr>
+          <tr><td>Solar carports</td><td>$2.85 / watt</td><td>Includes steel and LED lighting</td></tr>
+          <tr><td>Commercial battery storage</td><td>$650 / kWh</td><td>Minimum 200 kWh</td></tr>
+          <tr><td>Level 2 EV charger</td><td>$2,400 each</td><td>Installed, networked</td></tr>
+          <tr><td>DC fast charger 150 kW</td><td>$68,000 each</td><td>Excludes utility upgrade</td></tr>
+          <tr><td>O&amp;M Basic / Premium</td><td>$18 / $32 per kW per year</td><td>Premium includes production guarantee</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:16px;color:var(--muted);font-size:.93rem">Incentives shown in proposals are estimates. Please confirm tax credit eligibility with your tax advisor. <a href="products/catalog-and-pricing.html">Full price book</a> · <a href="products/warranties-and-financing.html">Warranties &amp; financing</a></p>
+  </div>
+</section>
+
+<section id="about" class="mist">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">About us</div>
+      <h2>Local since 2014</h2>
+      <p>Founded in a Sacramento garage by an electrical engineer and a master electrician, Tidewell has grown to 86 people across three offices. Our mission: help every home and business in our region make, store and use its own clean power.</p>
+    </div>
+    <div class="team">
+      <div class="person"><div class="avatar" aria-hidden="true">MO</div><b>Maren Okafor</b><span>Co-founder &amp; CEO</span></div>
+      <div class="person"><div class="avatar" aria-hidden="true">SW</div><b>Sam Whitaker</b><span>Co-founder &amp; Director of Operations</span></div>
+      <div class="person"><div class="avatar" aria-hidden="true">GH</div><b>Grant Hollis</b><span>Chief Financial Officer</span></div>
+      <div class="person"><div class="avatar" aria-hidden="true">DR</div><b>Daniel Reyes</b><span>VP of Sales</span></div>
+    </div>
+    <p style="margin-top:24px"><a href="company/overview.html">Company overview &amp; history</a> · <a href="company/leadership-and-org.html">Leadership &amp; org chart</a></p>
+  </div>
+</section>
+
+<section id="resources">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Resources</div>
+      <h2>Company knowledge base</h2>
+      <p>Policies, product information, playbooks and data for the Tidewell team.</p>
+    </div>
+    <div class="res">
+      <a href="support/faq-and-troubleshooting.html"><b>Customer FAQ</b><span>Outages, NEM 3.0, cleaning, error codes</span></a>
+      <a href="support/service-level-agreements.html"><b>Service levels</b><span>Response times by priority and plan</span></a>
+      <a href="products/catalog-and-pricing.html"><b>Product catalog &amp; price book</b><span>SKUs, list prices, volume discounts</span></a>
+      <a href="products/warranties-and-financing.html"><b>Warranties &amp; financing</b><span>Coverage terms, PPA and loan options</span></a>
+      <a href="sales/playbook.html"><b>Sales playbook</b><span>Stages, personas, discovery questions</span></a>
+      <a href="sales/objections-and-competitors.html"><b>Objections &amp; competitors</b><span>Battlecards and responses</span></a>
+      <a href="sales/email-templates.html"><b>Email templates</b><span>Follow-ups, proposals, renewals</span></a>
+      <a href="operations/installation-sop.html"><b>Installation SOP</b><span>Phases, timelines, change orders</span></a>
+      <a href="operations/safety-policy.html"><b>Safety policy</b><span>Fall protection, heat, electrical</span></a>
+      <a href="people/employee-handbook.html"><b>Employee handbook</b><span>PTO, benefits, expenses, travel</span></a>
+      <a href="people/onboarding-checklist.html"><b>Onboarding checklist</b><span>First 90 days by role</span></a>
+      <a href="finance/q3-2026-business-review.html"><b>Q3 2026 business review</b><span>Revenue, margins, Q4 priorities</span></a>
+      <a href="marketing/brand-guide.html"><b>Brand guide</b><span>Logo, colors, typography, voice</span></a>
+      <a href="marketing/campaign-calendar.html"><b>Campaign calendar</b><span>Events and campaigns through Q2 2027</span></a>
+      <a href="meetings/2026-11-30-weekly-sales-meeting.html"><b>Meeting notes</b><span>Weekly sales, leadership, account reviews</span></a>
+      <a href="data/crm/Tidewell_CRM.xlsx"><b>CRM export (.xlsx)</b><span>Accounts, deals, activities, tickets, leads</span></a>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="mist">
+  <div class="wrap contact">
+    <div>
+      <div class="eyebrow">Contact</div>
+      <h2>Get a free energy assessment</h2>
+      <p style="color:var(--muted)">Tell us a little about your home or business and we'll reach out within one business day.</p>
+      <form action="mailto:hello@tidewell.example" method="post" enctype="text/plain">
+        <label>Name<input name="name" autocomplete="name" required></label>
+        <label>Email<input type="email" name="email" autocomplete="email" required></label>
+        <label>I'm interested in
+          <select name="interest">
+            <option>Home solar &amp; battery</option>
+            <option>Commercial solar + storage</option>
+            <option>EV charging</option>
+            <option>Service for an existing system</option>
+          </select>
+        </label>
+        <label>Message<textarea name="message"></textarea></label>
+        <button class="btn btn-teal" type="submit" style="border:0;cursor:pointer;font:inherit;font-weight:600">Send request</button>
+      </form>
+    </div>
+    <div class="offices">
+      <div class="office"><b>Sacramento (HQ)</b><br>1800 Riverpoint Way, Suite 200<br>Sacramento, CA · (555) 410-2200</div>
+      <div class="office"><b>Fresno</b><br>455 Orchard Business Park<br>Fresno, CA · (555) 410-2300</div>
+      <div class="office"><b>Reno</b><br>92 Kietzke Commerce Center<br>Reno, NV · (555) 410-2400</div>
+      <div class="office"><b>Support</b><br>support@tidewell.example · (555) 410-2250<br>Mon–Fri 7–6, Sat 8–12 · 24/7 for urgent issues</div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <img src="marketing/logo/tidewell-logo-reversed.svg" alt="Tidewell Solar &amp; Storage">
+      <div>CA C-10 &amp; C-46 Lic. #1099999 · NV C-2 Lic. #0099999<br>© 2026 Tidewell Solar &amp; Storage, Inc.</div>
+    </div>
+    <p class="demo-note">Demo site: Tidewell Solar &amp; Storage is a fictional company created for product demonstrations. All people, customers, addresses, license numbers, phone numbers and figures on this site are invented.</p>
+  </div>
+</footer>
+
+</body>
+</html>
